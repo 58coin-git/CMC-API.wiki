@@ -289,10 +289,7 @@ Trades response descriptions.
  | base_volume | string | Mandatory | Transaction amount in base pair volume. |
  | quote_volume | string | Mandatory | Transaction amount in quote pair volume. |
  | trade_timestamp | timestamp | Mandatory | Unix timestamp in milliseconds for when the transaction occurred. |
- | type | string | Mandatory | Used to determine whether or not the transaction originated as a buy or sell.
-  buy – Identifies an ask was removed from the order book.
-  sell – Identifies a bid was removed from the order book.
- |
+ | type | string | Mandatory | Used to determine whether or not the transaction originated as a buy or sell. <br>buy – Identifies an ask was removed from the order book. <br>sell – Identifies a bid was removed from the order book.|
 
 
 
